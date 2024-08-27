@@ -5,63 +5,63 @@
 ***
 ***
 
-# [📛 Adblocking / Privacy](https://github.com/fmhy/FMHY/wiki/%F0%9F%93%9B-Adblock---Privacy---Antivirus)
+# [📛 Adblocking / Privacy](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%93%9B-Adblock---Privacy---Antivirus)
 
 **Adblocking, Privacy, VPN's, Proxies, Antivirus**
 
 ***
 ***
 
-# [🤖 Artificial Intelligence](https://github.com/fmhy/FMHY/wiki/%F0%9F%A4%96-Artificial-Intelligence)
+# [🤖 Artificial Intelligence](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%A4%96-Artificial-Intelligence)
 
 **Chat Bots, Text Generators, Image Generators, ChatGPT Tools**
 
 ***
 ***
 
-# [📺 Movies / TV / Anime](https://github.com/fmhy/FMHY/wiki/%F0%9F%93%BA-Movies---TV---Anime---Sports)
+# [📺 Movies / TV / Anime](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%93%BA-Movies---TV---Anime---Sports)
 
 **Stream Videos, Download Videos, Torrent Videos**
 
 ***
 ***
 
-# [🎵 Music / Podcasts / Radio](https://github.com/fmhy/FMHY/wiki/%F0%9F%8E%B5-Music---Podcasts---Radio)
+# [🎵 Music / Podcasts / Radio](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%8E%B5-Music---Podcasts---Radio)
 
 **Stream Audio, Download Audio, Torrent Audio**
 
 ***
 ***
 
-# [🎮 Gaming / Emulation](https://github.com/fmhy/FMHY/wiki/%F0%9F%8E%AE-Gaming---Emulation)
+# [🎮 Gaming / Emulation](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%8E%AE-Gaming---Emulation)
 
 **Download Games, ROMs, Gaming Tools**
 
 ***
 ***
 
-# [📗 Books / Comics / Manga](https://github.com/fmhy/FMHY/wiki/%F0%9F%93%97-Books---Comics---Manga)
+# [📗 Books / Comics / Manga](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%93%97-Books---Comics---Manga)
 
 **Books, Comics, Magazines, Newspapers**
 
 ***
 ***
 
-# [💾 Downloading](https://github.com/fmhy/FMHY/wiki/%F0%9F%92%BE-Downloading)
+# [💾 Downloading](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%92%BE-Downloading)
 
 **Download Sites, Software Sites, Open Directories**
 
 ***
 ***
 
-# [🌀 Torrenting](https://github.com/fmhy/FMHY/wiki/%F0%9F%8C%80-Torrenting)
+# [🌀 Torrenting](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%8C%80-Torrenting)
 
 **Torrent Clients, Torrent Sites, Trackers**
 
 ***
 ***
 
-# [🧠 Educational](https://github.com/fmhy/FMHY/wiki/%F0%9F%A7%A0-Educational)
+# [🧠 Educational](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%A7%A0-Educational)
 
 **Courses, Documentaries, Learning Resources**
 
@@ -75,35 +75,35 @@
 ***
 ***
 
-# [📱 Android / iOS](https://github.com/fmhy/FMHY/wiki/%F0%9F%93%B1-Android---iOS)
+# [📱 Android / iOS](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%93%B1-Android---iOS)
 
 **Apps, Jailbreaking, Android Emulators**
 
 ***
 ***
 
-# [🐧 Linux / MacOS](https://github.com/fmhy/FMHY/wiki/%F0%9F%90%A7-Linux---MacOS)
+# [🐧 Linux / MacOS](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%90%A7-Linux---MacOS)
 
 **Apps, Software Sites, Gaming**
 
 ***
 ***
 
-# [🌏 Non-English](https://github.com/fmhy/FMHY/wiki/%F0%9F%8C%8F-Non-English)
+# [🌏 Non-English](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%8C%8F-Non-English)
 
 **International Piracy Sites** 
 
 ***
 ***
 
-# [📂 Miscellaneous](https://github.com/fmhy/FMHY/wiki/%F0%9F%93%82-Miscellaneous)
+# [📂 Miscellaneous](https://github.com/suportefloripa/FMHY/wiki/%F0%9F%93%82-Miscellaneous)
 
 **Extensions, Indexes, News, Health, Food, Fun**
 
 ***
 ***
 
-# [🔒 Backups](https://github.com/fmhy/FMHY/wiki/Backups)
+# [🔒 Backups](https://github.com/suportefloripa/FMHY/wiki/Backups)
 
 **FMHY Backups**
 
@@ -124,7 +124,7 @@
 
 **[Search FMHY](https://redd.it/105xraz)** - Search the Entire Wiki
 
-**[Edit FMHY](https://fmhy.net/other/contributing)** / [2](https://github.com/fmhy/FMHYedit/blob/main/CONTRIBUTING.md) - Make Changes to the Wiki
+**[Edit FMHY](https://fmhy.net/other/contributing)** / [2](https://github.com/suportefloripa/FMHYedit/blob/main/CONTRIBUTING.md) - Make Changes to the Wiki
 
 **[Site Hunting Guide](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/find-new-sites)** - Help Find New Sites
 
@@ -141,4 +141,4 @@
 
 ***
 
-[made with ❤️](https://github.com/fmhy/FMHYedit/blob/main/feedback.md)
+[made with ❤️](https://github.com/suportefloripa/FMHYedit/blob/main/feedback.md)
